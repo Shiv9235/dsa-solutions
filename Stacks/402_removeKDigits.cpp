@@ -22,14 +22,12 @@ string removeKDigits(string num, int k)
         }
         st.push(num[i]);
     }
-    if (k > 0)
+    while (k > 0)
     {
-        while (k > 0)
-        {
-            st.pop();
-            k--;
-        }
+        st.pop();
+        k--;
     }
+
     while (!st.empty())
     {
         ans += st.top();
