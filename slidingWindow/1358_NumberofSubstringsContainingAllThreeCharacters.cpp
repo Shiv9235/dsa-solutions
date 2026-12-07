@@ -4,12 +4,6 @@
 
 using namespace std;
 
-#include <iostream>
-#include <string>
-#include <unordered_map>
-
-using namespace std;
-
 int numberOfSubstrings(string s)
 {
     int n = s.size();
